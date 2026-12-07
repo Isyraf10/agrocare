@@ -1,0 +1,232 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2933;
+  background: #f7f8f2;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+a { color: inherit; text-decoration: none; }
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  padding: 1rem 5vw;
+  background: #276749;
+  color: white;
+}
+
+.header-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.75rem;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand { font-size: 1.25rem; font-weight: 700; }
+
+nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+nav a:hover { text-decoration: underline; }
+
+.status-pill {
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.pill-online { background: #c6f6d5; color: #22543d; }
+.pill-offline { background: #fed7d7; color: #822727; }
+
+.lang-toggle {
+  display: inline-flex;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.lang-btn {
+  border: 0;
+  padding: 0.3rem 0.6rem;
+  background: transparent;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lang-btn.active {
+  background: white;
+  color: #276749;
+}
+
+.content { max-width: 1080px; margin: 0 auto; padding: 2rem 1.5rem 3rem; }
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.card {
+  padding: 1.5rem;
+  border: 1px solid #d8e2d4;
+  border-radius: 12px;
+  background: white;
+  margin-bottom: 1.5rem;
+}
+
+.card h2 { margin-top: 0; font-size: 1.15rem; }
+
+.muted { color: #52635a; }
+
+.module-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.module-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e2ece0;
+  border-radius: 8px;
+}
+
+.module-link:hover { background: #f3f7f1; }
+
+.form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.field label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #cbd5c7;
+  border-radius: 8px;
+  font: inherit;
+  background: #fff;
+}
+
+.row-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+}
+
+.btn {
+  padding: 0.55rem 1rem;
+  border: 0;
+  border-radius: 8px;
+  background: #276749;
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background: #edf2eb;
+  color: #1f2933;
+  border: 1px solid #cbd5c7;
+}
+
+.alert {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-size: 0.92rem;
+}
+
+.alert-success { background: #e6fffa; border: 1px solid #81e6d9; color: #234e52; }
+.alert-warning { background: #fefcbf; border: 1px solid #f6e05e; color: #744210; }
+.alert-error { background: #fff5f5; border: 1px solid #feb2b2; color: #822727; }
+
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.badge-ok { background: #c6f6d5; color: #22543d; }
+.badge-warn { background: #fefcbf; color: #744210; }
+.badge-danger { background: #fed7d7; color: #822727; }
+.badge-info { background: #bee3f8; color: #2a4365; }
+
+.table-wrap { overflow-x: auto; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+th, td {
+  text-align: left;
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid #e2ece0;
+}
+
+th { color: #3d4f44; font-weight: 700; }
+
+.thumb {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #d8e2d4;
+}
+
+.item-list {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.item-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid #e2ece0;
+  border-radius: 10px;
+}

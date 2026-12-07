@@ -1,0 +1,32 @@
+{
+  "name": "AgroCare HITL disease alert",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "disease-alert",
+        "httpMethod": "POST",
+        "responseMode": "onReceived"
+      },
+      "id": "agrocare-webhook",
+      "name": "Disease alert webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [260, 300],
+      "webhookId": "agrocare-disease-alert"
+    },
+    {
+      "parameters": {
+        "content": "Connect this workflow to an approved Telegram bot and add human review/approval steps before importing or activating it."
+      },
+      "id": "review-setup-note",
+      "name": "HITL setup required",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [500, 300]
+    }
+  ],
+  "connections": {},
+  "active": false,
+  "settings": {},
+  "versionId": "1"
+}
